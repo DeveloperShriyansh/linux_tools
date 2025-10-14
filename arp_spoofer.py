@@ -5,6 +5,8 @@ import scapy.all as scapy
 import time
 
 
+#some updates for testing
+
 def scan(ip):
     arp_request = scapy.ARP(pdst=ip)
     broadcast = scapy.Ether(dst="ff:ff:ff:ff:ff:ff")
